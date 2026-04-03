@@ -1,0 +1,19 @@
+# Secrets — не коммитить (шаблон: .env.example)
+.env
+token.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+
+# Local / IDE
+.idea/
+.vscode/
+*.log
